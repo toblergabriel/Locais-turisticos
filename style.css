@@ -1,0 +1,53 @@
+body{
+    margin: 0 auto;
+    max-width: 1200px;
+    
+}
+
+p{
+    font-family: open sans, sans-serif;
+    font-size: 16px;
+    font-weight: normal;
+    border: 1px solid red;
+    width: 1120px;
+}
+
+#header{
+    color: #E1624F;
+    margin-bottom: 8px;
+    font-family: open sans, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+
+}
+
+img{
+    border-radius: 16px;
+    width: 1120px;
+    height: 660px;
+}
+
+h1{
+    font-family: open sans, sans-serif;
+    margin-bottom: 40px;
+    font-size: 36px;
+}
+
+h2{
+    font-family: open sans, sans-serif;
+    font-size: 32px;
+    margin-top: 8px;
+}
+
+subtitle{
+    margin-top: 24px;
+    margin-bottom: 64px;
+    width: 1120px;
+    line-height: auto;
+    font-style: italic;
+    display: block;
+    text-align: center;
+    font-size: 16px;
+}
+
