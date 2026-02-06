@@ -22,6 +22,10 @@ p{
 
 }
 
+.inicio{
+    margin-top: 60px;
+}
+
 img{
     border-radius: 16px;
     width: 1120px;
@@ -51,3 +55,13 @@ subtitle{
     font-size: 16px;
 }
 
+li::marker {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 700;
+  font-size: 28px; /* mesmo tamanho do h3 */
+}
+
+h3{
+    font-family: open sans, sans-serif;
+    font-size: 28px;
+}
