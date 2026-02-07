@@ -8,9 +8,9 @@ p{
     font-family: open sans, sans-serif;
     font-size: 16px;
     font-weight: normal;
-    border: 1px solid red;
     width: 1120px;
 }
+
 
 #header{
     color: #E1624F;
@@ -22,6 +22,10 @@ p{
 
 }
 
+#primeiro{
+    margin-bottom: 64px;
+}
+
 .inicio{
     margin-top: 60px;
 }
@@ -30,6 +34,25 @@ img{
     border-radius: 16px;
     width: 1120px;
     height: 660px;
+    
+}
+
+#templo{
+    width: 1120px;
+    height: 350px;
+    margin-top: 48px;
+}
+
+#montanhas{
+    width: 1120px;
+    height: 350px;
+    margin-top: 48px;
+}
+
+#parque{
+    width: 1120px;
+    height: 350px;
+    margin-top: 48px;
 }
 
 h1{
@@ -58,10 +81,60 @@ subtitle{
 li::marker {
   font-family: "Open Sans", sans-serif;
   font-weight: 700;
-  font-size: 28px; /* mesmo tamanho do h3 */
+  font-size: 28px; /* mesmo tamanho do h3 */;
 }
 
 h3{
     font-family: open sans, sans-serif;
     font-size: 28px;
+    display: block;
+    margin-bottom: 0px;
+    width: 1120px;
+}
+
+span{
+    font-family: open sans, sans-serif;
+    font-size: 16px;
+    color: blue;
+    
+}
+
+.casais{
+    font-family: open sans, sans-serif;
+    font-size: 16px;
+    color: purple;
+}
+
+.familias{
+    font-family: open sans, sans-serif;
+    font-size: 16px;
+    color: pink;
+}
+
+.orcamento{
+    font-family: open sans, sans-serif;
+    font-size: 16px;
+    color: orange;
+
+}
+
+#last{
+    margin-bottom: 40px;
+}
+
+#ultimo{
+    margin-top: 40px;
+     width: 1120px;
+    line-height: auto;
+    
+    text-align: center;
+    font-size: 16px;
+}
+
+footer{
+    margin-top: 60px;
+    width: 1120px;
+    line-height: auto;
+    text-align: center;
+    font-size: 16px;
 }
